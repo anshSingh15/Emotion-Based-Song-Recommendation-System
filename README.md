@@ -98,7 +98,3 @@ Artificial Intelligence, Machine Learning, Computer Vision
 ### For rocrock-
 
 <img width="1919" height="1017" alt="Screenshot 2026-01-10 041726" src="https://github.com/user-attachments/assets/5a974d83-a0f0-4674-9e9d-a3b1a541473e" />
-
-### Author
-# Subham Bisht
-Computer Science Engineer
